@@ -19,7 +19,7 @@
 | 4. HTTP, JSON and APIs | Yes | Nothing needed |
 | 5. SQL basics | Yes | Nothing needed |
 | 6. Keeping secrets safe | Yes | Nothing needed |
-| 7. Working with Claude in a Claude project | Yes (verified using OpenCode) | Nothing needed |
+| 7. Working with Claude in a Claude project | Yes (verified in a Claude project; also tested in OpenCode) | Nothing needed |
 
 ## Reflection
 
