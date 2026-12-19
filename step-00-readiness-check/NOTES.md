@@ -13,7 +13,7 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Partly: fork cloned; commit, tag and push pending | |
+| 1. Git and GitHub | Yes | Nothing needed |
 | 2. The terminal | Yes | Nothing needed |
 | 3. Reading TypeScript | Yes | Nothing needed |
 | 4. HTTP, JSON and APIs | Yes | Nothing needed |
