@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local development. Keep .dev.vars itself out of git.
+# This step needs no secrets: the notes live in the NOTES KV binding.

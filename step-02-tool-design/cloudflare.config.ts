@@ -1,0 +1,19 @@
+import { bindings, defineConfig } from "cf/config";
+import * as entrypoint from "./src/index.ts" with { type: "cf-worker" };
+
+export default defineConfig({
+	worker: {
+		name: "learn-mcp-step-02",
+		compatibilityDate: "2026-12-20",
+		entrypoint,
+		observability: {
+			enabled: true,
+			logs: { enabled: true },
+			traces: { enabled: true, headSamplingRate: 0.05 },
+			issues: { enabled: true },
+		},
+		env: {
+			NOTES: bindings.kv({ id: "adaff5c996d0435885b357694787f6ec" }),
+		},
+	},
+});
