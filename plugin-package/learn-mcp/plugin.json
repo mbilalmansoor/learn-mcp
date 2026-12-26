@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "learn-mcp",
+  "version": "0.1.0",
+  "description": "Connect to the Learn MCP Step 04 notes server.",
+  "author": { "name": "Learn MCP" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Learn MCP",
+        "shortDescription": "Access your MCP notes",
+        "longDescription": "Connect to the Learn MCP Step 04 server to work with your notes.",
+        "developerName": "Learn MCP",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Show my notes."
+      }
+    }
+  }
+}

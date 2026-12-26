@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "learn-mcp": {
+      "type": "streamable-http",
+      "url": "https://learn-mcp-step-04.m-bilalmansoor999.workers.dev/mcp"
+    }
+  }
+}
