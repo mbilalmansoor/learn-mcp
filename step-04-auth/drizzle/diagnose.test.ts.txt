@@ -1,0 +1,22 @@
+import { env } from "cloudflare:workers";
+import { it } from "vite-plus/test";
+import { createAuth } from "../src/auth";
+
+// Temporary diagnostic: starts Better Auth directly, the step that requireMcpAuth
+// waits for before it checks any token, and prints the error if it fails.
+it("diagnose Better Auth start-up", async () => {
+	try {
+		const auth = createAuth(
+			(env as unknown as { DB: D1Database }).DB,
+			"http://localhost:5173",
+			"diagnostic-secret-0123456789abcdef0123456789abcdef",
+		);
+		const ctx = await Promise.race([
+			auth.$context,
+			new Promise((_, reject) => setTimeout(() => reject(new Error("timed out after 15s")), 15000)),
+		]);
+		console.log("DIAG OK baseURL=", (ctx as { baseURL?: string }).baseURL);
+	} catch (err) {
+		console.log("DIAG FAILED", err instanceof Error ? `${err.message}\n${err.stack}` : String(err));
+	}
+}, 30000);
