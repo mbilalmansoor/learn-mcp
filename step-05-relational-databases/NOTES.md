@@ -47,7 +47,7 @@ Every table has `org_id` in its primary key and in every foreign key, so a row c
 
 ## Practice
 
-Practice: (write your answers on one line before you open the answers, e.g. `1 C, 2 A, 3 D, ...`)
+Practice: 1 C, 2 A, 3 D, 4 B, 5 A, 6 C, 7 B, 8 D, 9 A, 10 C, 11 D, 12 C, 13 B, 14 B, 15 A
 
 ## Not done
 
@@ -55,6 +55,6 @@ ChatGPT testing was skipped (no ChatGPT premium on this account).
 
 ## Reflection
 
-- What I learned:
-- What was hard and how I got past it:
-- What I will learn next on my own:
+- What I learned: how to design a sales database in Neon Postgres from a flat spreadsheet through 1NF, 2NF and 3NF, and how to expose it through fixed, parameterized read-only tools scoped to the caller's company.
+- What was hard and how I got past it: spotting update/insert/delete anomalies in the flat sheet and knowing where each fact belongs; I mapped each anomaly to the exact normal form that fixes it.
+- What I will learn next on my own: row-level security with Hyperdrive and paginated tools in step 06.
