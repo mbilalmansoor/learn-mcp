@@ -1,0 +1,31 @@
+order_id,order_date,customer_name,customer_email,customer_city,product_name,category,unit_price,quantity
+1001,2026-01-05,Sara Khan,sara@example.com,Karachi,Notebook A5,Stationery,250,3
+1001,2026-01-05,Sara Khan,sara@example.com,Karachi,Blue Pen,Stationery,60,10
+1002,2026-01-09,Omar Ali,omar@example.com,Lahore,Desk Lamp,Office,1800,1
+1003,2026-01-14,Ayesha Malik,ayesha@example.com,Karachi,Filing Box,Storage,700,4
+1004,2026-01-20,Bilal Shah,bilal@example.com,Hyderabad,Stapler,Office,450,2
+1004,2026-01-20,Bilal Shah,bilal@example.com,Hyderabad,Label Roll,Labels,380,5
+1005,2026-02-02,Sara Khan,sara@example.com,Karachi,Whiteboard Marker,Stationery,120,6
+1006,2026-02-08,Hina Iqbal,hina@example.com,Rawalpindi,Chair Mat,Office,3200,1
+1007,2026-02-11,Omar Ali,omar@example.com,Islamabad,Notebook A5,Stationery,250,8
+1008,2026-02-17,Ayesha Malik,ayesha@example.com,Karachi,Desk Lamp,Office,1800,2
+1009,2026-02-24,Bilal Shah,bilal@example.com,Hyderabad,Blue Pen,Stationery,60,20
+1010,2026-03-03,Sara Khan,sara@example.com,Karachi,Stapler,Office,450,3
+1011,2026-03-06,Hina Iqbal,hina@example.com,Rawalpindi,Filing Box,Storage,700,2
+1011,2026-03-06,Hina Iqbal,hina@example.com,Rawalpindi,Label Roll,Labels,380,4
+1012,2026-03-12,Omar Ali,omar@example.com,Islamabad,Chair Mat,Office,3200,1
+1013,2026-03-19,Ayesha Malik,ayesha@example.com,Karachi,Whiteboard Marker,Stationery,120,10
+1014,2026-03-25,Bilal Shah,bilal@example.com,Hyderabad,Desk Lamp,Office,1800,1
+1015,2026-04-02,Sara Khan,sara@example.com,Karachi,Notebook A5,Stationery,250,5
+1015,2026-04-02,Sara Khan,sara@example.com,Karachi,Blue Pen,Stationery,60,12
+1016,2026-04-09,Hina Iqbal,hina@example.com,Rawalpindi,Stapler,Office,450,4
+1017,2026-04-15,Omar Ali,omar@example.com,Islamabad,Filing Box,Storage,700,3
+1018,2026-04-22,Ayesha Malik,ayesha@example.com,Karachi,Label Roll,Labels,380,6
+1019,2026-05-04,Bilal Shah,bilal@example.com,Hyderabad,Chair Mat,Office,3200,1
+1020,2026-05-11,Sara Khan,sara@example.com,Karachi,Desk Lamp,Office,1800,1
+1021,2026-05-18,Hina Iqbal,hina@example.com,Rawalpindi,Whiteboard Marker,Stationery,120,8
+1022,2026-05-26,Omar Ali,omar@example.com,Islamabad,Blue Pen,Stationery,60,15
+1023,2026-06-01,Ayesha Malik,ayesha@example.com,Karachi,Notebook A5,Stationery,250,4
+1024,2026-06-08,Bilal Shah,bilal@example.com,Hyderabad,Stapler,Office,450,2
+1025,2026-06-14,Sara Khan,sara@example.com,Karachi,Filing Box,Storage,700,2
+1026,2026-06-21,Hina Iqbal,hina@example.com,Rawalpindi,Label Roll,Labels,380,3
